@@ -234,7 +234,7 @@ Object.defineProperty(navigator, 'plugins',   { get: () => [] });
 Object.defineProperty(navigator, 'hardwareConcurrency', { get: () => 6 });
 ```
 
-3. **인간형 스크롤 구현** — 뷰포트의 60~100% 범위를 4~8단계로 나눠 랜덤 지터 포함 스크롤
+3. **인간형 스크롤 구현** — 뷰포트의 60\~100% 범위를 4\~8단계로 나눠 랜덤 지터 포함 스크롤
 
 ```python
 # 뷰포트의 60~100% 범위를 4~8 단계로 나눠 스크롤 (사람 패턴 모사)
